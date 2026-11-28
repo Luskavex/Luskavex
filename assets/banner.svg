@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Luskavex — software studio">
+  <defs>
+    <radialGradient id="g" cx="78%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#1f5c3a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#070a08" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="#070a08"/>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g fill="none" stroke="#8fd9a8" stroke-width="5" stroke-linecap="square">
+    <path d="M72 86v108h88"/><path d="M100 86v80h60"/><path d="M128 86v52h32"/>
+  </g>
+  <text x="196" y="170" fill="#e8efe9" font-family="Georgia, 'Times New Roman', serif" font-size="76">Luskavex</text>
+  <text x="200" y="214" fill="#93a69a" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="17" letter-spacing="3">WEB · MOBILE · AUTOMATION · CUSTOM SOFTWARE</text>
+  <text x="1128" y="262" text-anchor="end" fill="#8fd9a8" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26">Small, fast, dependable.</text>
+  <path d="M0 299.5H1200" stroke="#1b2a20"/>
+</svg>
